@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+#styled-text.active {
+  color: white;
+  background: #007bff;
+  padding: 5px;
+  border-radius: 5px;
+}
